@@ -1,0 +1,37 @@
+
+# ==============================
+# 1. Backend API
+# ==============================
+fastapi
+uvicorn[standard]
+
+# ==============================
+# 2. Data Validation
+# ==============================
+pydantic
+pydantic-settings
+
+# ==============================
+# 3. Database
+# ==============================
+sqlalchemy
+psycopg[binary]
+alembic
+
+# ==============================
+# 4. AI and Agent Development
+# ==============================
+groq
+langchain-groq
+langgraph
+
+# ==============================
+# 5. Environment Management
+# ==============================
+python-dotenv
+
+# ==============================
+# 6. Testing
+# ==============================
+pytest
+httpx
